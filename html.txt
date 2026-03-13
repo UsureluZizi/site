@@ -1,10 +1,15 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reciclarea Selectiva</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f7f4;
+            color: #333;
+               FII RESPONSABIL,RECICLEAZA!
+          <body>
 <html>
-  <head>
-  <title>    
-          Reciclarea selectiva
-  </title>
-  </head>
-  <body>
-          Fii responsabil,recicleaza!
-  </body>
-</html>
